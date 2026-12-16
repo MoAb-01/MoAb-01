@@ -3,7 +3,6 @@
 # Mohamed Abdou
 
 **Backend Systems & Applied AI Engineer · Computer & Electrical-Electronics Engineering**  
-İzmir Kâtip Çelebi Üniversitesi
 
 [![GitHub](https://img.shields.io/badge/GitHub-MoAb--01-181717?style=flat-square&logo=github)](https://github.com/MoAb-01)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Abdou-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/contact-mohamed-abdou/)
