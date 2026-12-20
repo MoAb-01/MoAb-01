@@ -19,7 +19,7 @@ Double-major undergraduate in Computer Engineering and Electrical-Electronics En
 ### Highlighted Projects
 
 - **[SENTRA](https://thesentraproject.netlify.app)** — Distributed edge-computing perimeter security platform.
-- **[Fiş Analytics](https://github.com/MoAb-01)** — Full-stack AI receipt and invoice analytics platform.
+- **[Fiş Analytics](https://github.com/MoAb-01/FisAnalytics)** — Full-stack AI receipt and invoice analytics platform.
 - **[UniFocus](https://github.com/MoAb-01/unifocus)** — Open-source cross-platform student productivity and collaborative study room app.
 - **SURGEXA** — AI-automated surgical pendant system.
 - **[SURGEXA+](https://github.com/MoAb-01)** — Full-stack 3D operating room pendant simulation and digital twin platform.
