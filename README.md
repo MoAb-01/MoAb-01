@@ -13,20 +13,19 @@
 ---
 
 ### Engineering Focus
-Double-major undergraduate in Computer Engineering building **deterministic backend architectures**, **quantized edge-AI pipelines**, and **bare-metal embedded systems**. Experienced in bridging low-level hardware communication with fault-tolerant, backends.
+Computer Engineering undergraduate building **bare-metal embedded systems**, **deterministic backend architectures**, and **quantized edge-AI pipelines**. Experienced in bridging low-level hardware communication with fault-tolerant backends.
 
 ---
 
 ### Highlighted Projects
-
+- **[Industry Tank SCADA Simulator](https://github.com/MoAb-01/Industry_Tank_Scada_Simulator)** — Industrial tank controller featuring STM32F407VG FreeRTOS firmware and a dual-slot OTA bootloader in Renode, a 50 Hz ODE physics plant, a FastAPI/PostgreSQL historian, and a React HMI.
+- **SURGEXA** — Voice-controlled surgical pendant automation system built on Raspberry Pi and Arduino, integrating environmental sensors, PWM actuation, and lighting control.
 - **[CASU](https://github.com/MoAb-01/CASU)** — Bare-metal, power-fail-safe secure bootloader and dual-slot OTA update framework for ARM Cortex-M.
-- **[Industry Tank SCADA Simulator](https://github.com/MoAb-01/Industry_Tank_Scada_Simulator)** — An industrial tank controller: STM32F407VG FreeRTOS firmware and dual-slot OTA bootloader in Renode, 50 Hz ODE physics plant, FastAPI/PostgreSQL historian, and React HMI interface.
+- **[ATmega128-Embedded-Thermostat](https://github.com/MoAb-01/ATmega128-Embedded-Thermostat)** — Bare-metal AVR microcontroller thermostat firmware.
 - **[SENTRA](https://thesentraproject.netlify.app)** — Distributed edge-computing perimeter security platform.
 - **[Fiş Analytics](https://github.com/MoAb-01/FisAnalytics)** — Full-stack AI receipt and invoice analytics platform.
 - **[UniFocus](https://github.com/MoAb-01/unifocus)** — Open-source cross-platform student productivity and collaborative study room app.
-- **SURGEXA** — AI-automated surgical pendant system.
 - **[SURGEXA+](https://github.com/MoAb-01)** — Full-stack 3D operating room pendant simulation and digital twin platform.
-- **[ATmega128-Embedded-Thermostat](https://github.com/MoAb-01/ATmega128-Embedded-Thermostat)** — Bare-metal AVR microcontroller thermostat firmware.
 - **[PDM (Parallel Download Manager)](https://github.com/MoAb-01)** — Open-source multi-threaded download manager engineered in C++, JavaScript, and CSS.
 - **Classified & Private Repositories** — Ongoing proprietary hardware-software prototypes and pre-release R&D builds maintained in private repositories.
 
