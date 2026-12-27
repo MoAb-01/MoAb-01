@@ -6,18 +6,21 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-MoAb--01-181717?style=flat-square&logo=github)](https://github.com/MoAb-01)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Abdou-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/contact-mohamed-abdou/)
+[![Status](https://img.shields.io/badge/Looking%20for%20a%20job%3F-YES-2EA043?style=flat-square)](https://www.linkedin.com/in/contact-mohamed-abdou/)
 
 </div>
 
 ---
 
 ### Engineering Focus
-Double-major undergraduate in Computer Engineering and Electrical-Electronics Engineering building **deterministic backend architectures**, **quantized edge-AI pipelines**, and **bare-metal embedded systems**. Experienced in bridging low-level hardware communication (CAN bus, AVR/STM32 firmware) with fault-tolerant, offline-first software backends.
+Double-major undergraduate in Computer Engineering building **deterministic backend architectures**, **quantized edge-AI pipelines**, and **bare-metal embedded systems**. Experienced in bridging low-level hardware communication with fault-tolerant, backends.
 
 ---
 
 ### Highlighted Projects
 
+- **[CASU](https://github.com/MoAb-01/CASU)** — Bare-metal, power-fail-safe secure bootloader and dual-slot OTA update framework for ARM Cortex-M.
+- **[Industry Tank SCADA Simulator](https://github.com/MoAb-01/Industry_Tank_Scada_Simulator)** — An industrial tank controller: STM32F407VG FreeRTOS firmware and dual-slot OTA bootloader in Renode, 50 Hz ODE physics plant, FastAPI/PostgreSQL historian, and React HMI interface.
 - **[SENTRA](https://thesentraproject.netlify.app)** — Distributed edge-computing perimeter security platform.
 - **[Fiş Analytics](https://github.com/MoAb-01/FisAnalytics)** — Full-stack AI receipt and invoice analytics platform.
 - **[UniFocus](https://github.com/MoAb-01/unifocus)** — Open-source cross-platform student productivity and collaborative study room app.
@@ -33,10 +36,10 @@ Double-major undergraduate in Computer Engineering and Electrical-Electronics En
 
 | Domain | Technologies |
 | :--- | :--- |
+| **Embedded & Hardware** | C, C++, FreeRTOS, STM32, ARM Cortex-M, AVR, ESP32, Raspberry Pi, NVIDIA Jetson, CAN Bus, QEMU, Renode, Proteus |
 | **Backend & Databases** | Python, FastAPI, Node.js, PostgreSQL, MySQL, SQLite (WAL), Rust, Java |
 | **AI & Edge Inference** | PyTorch, YOLOv8, ONNX Runtime, OpenCV, VOSK |
 | **Frontend & Mobile** | Dart (Flutter), JavaScript/TypeScript, React |
-| **Embedded & Hardware** | C, C++, STM32, AVR, ESP32, Raspberry Pi, NVIDIA Jetson, CAN Bus, Proteus |
 | **Operating Systems** | Linux, Windows |
 
 ---
